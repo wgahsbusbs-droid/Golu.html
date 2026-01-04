@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Friendship Card</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .card {
+        width: 320px;
+        height: 420px;
+        background: #ffffff;
+        border-radius: 20px;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        text-align: center;
+        padding: 25px;
+        animation: pop 1.2s ease;
+    }
+
+    @keyframes pop {
+        0% { transform: scale(0.6); opacity: 0; }
+        100% { transform: scale(1); opacity: 1; }
+    }
+
+    h1 {
+        color: #1e3c72;
+        margin-bottom: 10px;
+    }
+
+    .icon {
+        font-size: 50px;
+        margin: 10px 0;
+        animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+        0%,100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+
+    p {
+        font-size: 15px;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    .from {
+        margin-top: 20px;
+        font-weight: bold;
+        color: #2c5364;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="icon">🤝💙</div>
+    <h1>Best Friend</h1>
+    <p>
+        You are not just my friend,<br>
+        you are my brother by choice.<br>
+        Thanks for standing with me<br>
+        in every up and down of life.
+    </p>
+    <p>
+        Real friends are rare,<br>
+        and I’m lucky to have you.
+    </p>
+    <div class="from">
+        — Your Friend 💙
+    </div>
+</div>
+
+</body>
+</html>
